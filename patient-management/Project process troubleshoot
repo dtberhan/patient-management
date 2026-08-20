@@ -1,0 +1,10 @@
+The main issues we worked through were:
+
+H2 mem:testdb being recreated on restart
+register_date vs registered_date
+Hibernate ddl-auto=update trying to add a NOT NULL column to existing rows and solved with
+ ddl-auto=create and after creating updated back to ddl-auto=update
+Using data.sql to populate the database, added data.sql and wrote the sql statement to insert
+IntelliJ HTTP Client requiring a license in your setup
+under patient-management -> patient-service, we have http request files created but this works only for subscribed IDE
+and here it's solely for tutorial purpose
